@@ -12,9 +12,16 @@
     header { background:var(--dark); color:#fff; padding:1.2rem 5%; }
     header h1 { font-size:1.4rem; }
     main { max-width:760px; margin:0 auto; padding:2rem 5% 3rem; }
-    .note { background:var(--note); color:var(--note-text); padding:.9rem 1rem; border-radius:8px; font-size:.92rem; margin-bottom:1.5rem; }
+    .note { background:var(--note); color:var(--note-text); padding:.7rem 1rem; border-radius:8px; font-size:.88rem; margin-bottom:1.5rem; }
+    .toc { background:#fff; padding:1rem 1.2rem; border-radius:8px; margin-bottom:1.5rem; font-size:.95rem; }
+    .toc h2 { font-size:1rem; border:none; margin:0 0 .4rem; padding:0; }
+    .toc ol { padding-left:1.2rem; }
+    .toc a { color:#0b5cad; }
     h2 { font-size:1.25rem; margin:2.2rem 0 .6rem; border-bottom:1px solid #dde; padding-bottom:.3rem; }
+    h3 { font-size:1rem; margin:1rem 0 .4rem; }
     p + p { margin-top:.6rem; }
+    ul { padding-left:1.2rem; margin-top:.4rem; }
+    li + li { margin-top:.3rem; }
     .src { font-size:.85rem; color:var(--muted); margin-top:.6rem; }
     .src a { color:#0b5cad; }
     .gap { background:#eef0f2; padding:.6rem .9rem; border-radius:8px; font-size:.9rem; margin-top:.6rem; }
@@ -30,29 +37,65 @@
 
 <main>
 
-  <p class="note"><strong>About these summaries:</strong> They draw on manufacturer information and published reviews, with the sources linked under each one. The author hasn't tested these products. Last updated 16 December 2026. Prices are as reported by the sources on that date and change often, so check the current price with the retailer before you buy.</p>
+  <p class="note"><strong>About these summaries:</strong> Based on manufacturer information and published reviews, with sources linked. The author hasn't tested these products. Last updated 16 December 2026. Prices change often, so check the retailer before you buy.</p>
 
-  <h2>MagSafe desk stand: Twelve South HiRise Pro</h2>
+  <nav class="toc">
+    <h2>Contents</h2>
+    <ol>
+      <li><a href="#magsafe">MagSafe desk stand: Twelve South HiRise Pro</a></li>
+      <li><a href="#printer">Mini thermal label printer: Brother P-touch Cube Plus PT-P710BT</a></li>
+      <li><a href="#light">Monitor light bar: BenQ ScreenBar Pro</a></li>
+      <li><a href="#cable">Cable management box: D-Line Cable Management Box</a></li>
+      <li><a href="#espresso">Portable espresso maker: Wacaco Nanopresso</a></li>
+    </ol>
+  </nav>
+
+  <h2 id="magsafe">MagSafe desk stand: Twelve South HiRise Pro</h2>
   <p>The HiRise Pro is a height-adjustable stand for MacBooks. According to the manufacturer, it has a compartment that holds a MagSafe charger, and a charging surface on top for an iPhone or AirPods.</p>
+  <h3>What to check before you buy</h3>
+  <ul>
+    <li>That the stand suits your MacBook model and your desk height.</li>
+    <li>Whether you already have a MagSafe charger you want to store in it.</li>
+  </ul>
   <p class="gap"><strong>Note:</strong> I couldn't find an independent review of this stand, so everything here comes from the manufacturer.</p>
   <p class="src">Source: <a href="https://apple.com/shop/product/HR1A2ZM/A/twelve-south-hirise-pro-adjustable-stand-for-macbook-with-magsafe">Apple store product listing</a> (manufacturer description).</p>
 
-  <h2>Mini thermal label printer: Brother P-touch Cube Plus PT-P710BT</h2>
+  <h2 id="printer">Mini thermal label printer: Brother P-touch Cube Plus PT-P710BT</h2>
   <p>Digital Camera World describes this as a small, light label printer that uses ribbon. Its resolution is 180 dpi, which the reviewer says is low, so pictures and small text look less sharp than on higher-resolution printers.</p>
+  <h3>What to check before you buy</h3>
+  <ul>
+    <li>Whether you need sharp images or mainly text and simple labels, given the resolution.</li>
+    <li>That the printer uses Brother TZe tapes, so check tape availability and cost.</li>
+  </ul>
   <p class="src">Source: <a href="https://www.digitalcameraworld.com/uk/reviews/brother-p-touch-cube-plus-pt-p710bt-review">Digital Camera World review</a>.</p>
 
-  <h2>Monitor light bar: BenQ ScreenBar Pro</h2>
+  <h2 id="light">Monitor light bar: BenQ ScreenBar Pro</h2>
   <p>Digital Camera World's UK review puts the price at £119 at the time of writing. The reviewer measured about 1,000 lux at the centre of the light, dropping to about 500 lux at the edges.</p>
+  <h3>What to check before you buy</h3>
+  <ul>
+    <li>That the light fits your monitor's thickness and mounting, since it clips onto the top of the screen.</li>
+    <li>Whether the light coverage suits the size of your desk.</li>
+  </ul>
   <p class="src">Source: <a href="https://www.digitalcameraworld.com/uk/reviews/benq-screenbar-pro-review">Digital Camera World review</a>.</p>
 
-  <h2>Cable management box: D-Line Cable Management Box</h2>
+  <h2 id="cable">Cable management box: D-Line Cable Management Box</h2>
   <p>This is a 16.5 × 6.5 × 5.25 inch ABS plastic box with three cable slots at the back. It's built to hold a power strip and the extra cable. Unlike an under-desk tray, it can sit out in the open on or beside the desk.</p>
+  <h3>What to check before you buy</h3>
+  <ul>
+    <li>That your power strip fits inside the box's dimensions.</li>
+    <li>Whether you want it hidden under the desk or in plain view.</li>
+  </ul>
   <p class="gap"><strong>Note:</strong> The review count quoted by one comparison site shows how popular the box is. It isn't an independent test.</p>
   <p class="src">Sources: <a href="https://www.ofzenandcomputing.com/best-cable-management-boxes-for-desks/">Ofzen and Computing comparison</a>; <a href="https://bgr.com/2068681/say-goodbye-to-ugly-power-strips-cable-organizer/">BGR</a>.</p>
 
-  <h2>Portable espresso maker: Wacaco Nanopresso</h2>
+  <h2 id="espresso">Portable espresso maker: Wacaco Nanopresso</h2>
   <p>CNN's testers describe it as weighing 11.9 ounces and making espresso anywhere you can get hot water. Tom's Guide points out that it has a water tank but can't heat water, so you'll need to heat the water yourself.</p>
   <p>A US article lists it at $69.90 on Amazon at the time of writing. I didn't find a confirmed UK price.</p>
+  <h3>What to check before you buy</h3>
+  <ul>
+    <li>How you'll heat water when you're away from a kettle.</li>
+    <li>Whether the weight suits how you travel.</li>
+  </ul>
   <p class="src">Sources: <a href="https://amp.cnn.com/cnn/cnn-underscored/reviews/best-portable-espresso-maker">CNN Underscored</a>; <a href="https://tomsguide.com/home/coffee-makers/wacaco-nanopresso-review">Tom's Guide</a>.</p>
 
 </main>
