@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://loged234.github.io/affiliate-254/sitemap.xml
