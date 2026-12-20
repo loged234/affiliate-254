@@ -470,13 +470,52 @@
     <section class="subscribe">
       <h2>Get notified when prices drop</h2>
       <p>Leave your email and I'll let you know if any of these 8 gadgets get a genuine price cut. No spam, unsubscribe any time.</p>
-      <form action="mailto:solea1742@gmail.com" method="post" enctype="text/plain">
+      <form id="notify-form">
+        <input type="hidden" name="access_key" value="ff865fd9-6146-4ce8-85fa-5a511ddb4e0b">
+        <input type="hidden" name="subject" value="New price-drop signup — Desk Gadgets">
+        <input type="hidden" name="from_name" value="Desk Gadgets site">
         <input type="email" name="email" placeholder="you@example.com" required aria-label="Your email address">
         <button type="submit">Notify me</button>
       </form>
-      <p class="fine">This opens your email app for now — a proper sign-up form is coming soon.</p>
+      <p class="fine" id="notify-fine">Your email goes straight to me — never shared or sold.</p>
     </section>
   </div>
+
+  <script>
+  (function () {
+    var form = document.getElementById('notify-form');
+    var fine = document.getElementById('notify-fine');
+    if (!form) return;
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var btn = form.querySelector('button');
+      var originalLabel = btn.textContent;
+      btn.disabled = true;
+      btn.textContent = 'Sending…';
+      fetch('https://api.web3forms.com/submit', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+        body: JSON.stringify(Object.fromEntries(new FormData(form)))
+      })
+        .then(function (res) { return res.json(); })
+        .then(function (data) {
+          if (data.success) {
+            form.style.display = 'none';
+            fine.textContent = "You're signed up — thanks! I'll email you if a genuine price drop shows up.";
+          } else {
+            btn.disabled = false;
+            btn.textContent = originalLabel;
+            fine.textContent = 'Something went wrong — please try again in a moment.';
+          }
+        })
+        .catch(function () {
+          btn.disabled = false;
+          btn.textContent = originalLabel;
+          fine.textContent = 'Could not reach the sign-up service — please try again shortly.';
+        });
+    });
+  })();
+  </script>
 </main>
 
 <footer class="site">
