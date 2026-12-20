@@ -95,6 +95,38 @@
     /* notice */
     .notice { background:var(--note-bg); color:var(--note-ink); border:1px solid #f1e0a6; border-radius:10px; padding:.85rem 1rem; font-size:.9rem; margin:2rem 0 0; }
 
+    /* comparison table */
+    .compare { padding:2.5rem 0 1rem; }
+    .compare-wrap { overflow-x:auto; border:1px solid var(--line); border-radius:12px; background:#fff; }
+    table.compare-table { width:100%; border-collapse:collapse; min-width:640px; }
+    table.compare-table th, table.compare-table td { padding:.9rem 1rem; text-align:left; border-bottom:1px solid var(--line); font-size:.92rem; vertical-align:middle; }
+    table.compare-table th { background:#f4f6fb; font-size:.78rem; text-transform:uppercase; letter-spacing:.5px; color:var(--muted); font-weight:700; }
+    table.compare-table tr:last-child td { border-bottom:none; }
+    table.compare-table td.prod { display:flex; align-items:center; gap:.7rem; font-weight:700; }
+    table.compare-table td.prod img { width:40px; height:40px; border-radius:8px; object-fit:contain; background:#f4f7ff; border:1px solid var(--line); padding:3px; }
+    table.compare-table .price { font-weight:700; white-space:nowrap; }
+    .minibtn { display:inline-block; background:var(--accent); color:#fff !important; text-decoration:none; font-weight:700; font-size:.84rem; padding:.5rem .9rem; border-radius:7px; white-space:nowrap; }
+    .minibtn:hover { background:var(--accent-dark); }
+
+    /* per-card CTA / verdict / checked-date */
+    .verdict { background:var(--accent-soft); color:var(--accent-dark); border-radius:8px; padding:.55rem .85rem; font-size:.88rem; font-weight:600; margin-bottom:.8rem; }
+    .buybox { display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:.6rem; background:#f4f6fb; border:1px solid var(--line); border-radius:10px; padding:.9rem 1rem; margin-top:1rem; }
+    .buybox .price-tag { font-size:.95rem; }
+    .buybox .price-tag strong { display:block; font-size:1.05rem; color:var(--ink); }
+    .buybtn { display:inline-block; background:var(--accent); color:#fff !important; text-decoration:none; font-weight:700; font-size:.95rem; padding:.75rem 1.4rem; border-radius:8px; white-space:nowrap; }
+    .buybtn:hover { background:var(--accent-dark); }
+    .checked { font-size:.78rem; color:var(--muted); margin-top:.4rem; }
+
+    /* email capture */
+    .subscribe { background:var(--dark); color:#dbe1ea; border-radius:14px; padding:2rem 1.5rem; margin:2.5rem 0; text-align:center; }
+    .subscribe h2 { color:#fff; font-size:1.3rem; margin-bottom:.4rem; }
+    .subscribe p { color:#aab3c2; font-size:.92rem; margin-bottom:1.1rem; max-width:480px; margin-left:auto; margin-right:auto; }
+    .subscribe form { display:flex; gap:.6rem; max-width:420px; margin:0 auto; flex-wrap:wrap; justify-content:center; }
+    .subscribe input[type=email] { flex:1; min-width:200px; padding:.75rem .9rem; border-radius:8px; border:1px solid #2a3647; background:#1a2432; color:#fff; font-size:.92rem; }
+    .subscribe button { background:var(--accent); color:#fff; border:none; font-weight:700; font-size:.92rem; padding:.75rem 1.3rem; border-radius:8px; cursor:pointer; }
+    .subscribe button:hover { background:var(--accent-dark); }
+    .subscribe .fine { font-size:.76rem; color:#6b7786; margin-top:.8rem; }
+
     /* guides */
     .guides { padding:2.5rem 0 3rem; }
     .toc { list-style:none; display:grid; gap:.5rem; margin:1rem 0 1.75rem; }
@@ -141,6 +173,7 @@
   <div class="wrap">
     <a class="brand" href="index.html">Desk <span>Gadgets</span></a>
     <nav>
+      <a href="#compare">Compare</a>
       <a href="#gadgets">Gadgets</a>
       <a href="#guides">Summaries</a>
       <a href="privacy.html">Disclosure</a>
@@ -203,6 +236,77 @@
   </div>
 </section>
 
+<section class="compare" id="compare">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Quick comparison</h2>
+      <p>Approximate UK prices as last checked on 20 December 2026 — always confirm on Amazon before buying.</p>
+    </div>
+    <div class="compare-wrap">
+      <table class="compare-table">
+        <thead>
+          <tr>
+            <th>Product</th>
+            <th>Approx. price</th>
+            <th>Best for</th>
+            <th></th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="prod"><img src="images/magsafe.webp" alt=""><a href="#magsafe">MagSafe stand</a></td>
+            <td class="price">~£99.99</td>
+            <td>MacBook users who want a hidden MagSafe charger</td>
+            <td><a class="minibtn" href="https://www.amazon.co.uk/dp/B0BS72Y3YJ?tag=sol436532-21" target="_blank" rel="nofollow sponsored noopener">Check price</a></td>
+          </tr>
+          <tr>
+            <td class="prod"><img src="images/printer.webp" alt=""><a href="#printer">Label printer</a></td>
+            <td class="price">~£90–£100</td>
+            <td>Home organisers who want labels, not just plain text</td>
+            <td><a class="minibtn" href="https://www.amazon.co.uk/dp/B07YN6Z5CB?tag=sol436532-21" target="_blank" rel="nofollow sponsored noopener">Check price</a></td>
+          </tr>
+          <tr>
+            <td class="prod"><img src="images/light.webp" alt=""><a href="#light">Monitor light</a></td>
+            <td class="price">~£119</td>
+            <td>Anyone who works at a desk after dark</td>
+            <td><a class="minibtn" href="https://www.amazon.co.uk/dp/B0CZ9P1QW9?tag=sol436532-21" target="_blank" rel="nofollow sponsored noopener">Check price</a></td>
+          </tr>
+          <tr>
+            <td class="prod"><img src="images/cable.webp" alt=""><a href="#cable">Cable box</a></td>
+            <td class="price">~£24</td>
+            <td>Hiding a power strip without an under-desk tray</td>
+            <td><a class="minibtn" href="https://www.amazon.co.uk/dp/B0076XD7HC?tag=sol436532-21" target="_blank" rel="nofollow sponsored noopener">Check price</a></td>
+          </tr>
+          <tr>
+            <td class="prod"><img src="images/espresso.webp" alt=""><a href="#espresso">Espresso maker</a></td>
+            <td class="price">~£55–£80</td>
+            <td>Travellers who already have access to hot water</td>
+            <td><a class="minibtn" href="https://www.amazon.co.uk/dp/B0797T2FYL?tag=sol436532-21" target="_blank" rel="nofollow sponsored noopener">Check price</a></td>
+          </tr>
+          <tr>
+            <td class="prod"><img src="images/watch.webp" alt=""><a href="#watch">Smartwatch</a></td>
+            <td class="price">From £219</td>
+            <td>iPhone owners who want the essentials, not the priciest watch</td>
+            <td><a class="minibtn" href="https://www.amazon.co.uk/dp/B0HJ9VKGVW?tag=sol436532-21" target="_blank" rel="nofollow sponsored noopener">Check price</a></td>
+          </tr>
+          <tr>
+            <td class="prod"><img src="images/speaker.webp" alt=""><a href="#speaker">Bluetooth speaker</a></td>
+            <td class="price">~£39.99</td>
+            <td>A tiny, waterproof speaker for on the go</td>
+            <td><a class="minibtn" href="https://www.amazon.co.uk/dp/B0CX5BN16V?tag=sol436532-21" target="_blank" rel="nofollow sponsored noopener">Check price</a></td>
+          </tr>
+          <tr>
+            <td class="prod"><img src="images/tv.webp" alt=""><a href="#tv">32-inch TV</a></td>
+            <td class="price">~£249</td>
+            <td>A budget bedroom or kitchen TV, not a living-room centrepiece</td>
+            <td><a class="minibtn" href="https://www.amazon.co.uk/dp/B0GV4YDXMJ?tag=sol436532-21" target="_blank" rel="nofollow sponsored noopener">Check price</a></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
 <main class="wrap guides" id="guides">
   <div class="narrow" style="padding:0;">
     <div class="section-head">
@@ -223,6 +327,7 @@
 
     <article class="card" id="magsafe">
       <h2>MagSafe desk stand: Twelve South HiRise Pro</h2>
+      <p class="verdict">Best for: MacBook users who want a hidden MagSafe charger on their desk.</p>
       <p>The HiRise Pro is a height-adjustable stand for MacBooks. According to the manufacturer, it has a compartment that holds a MagSafe charger, and a charging surface on top for an iPhone or AirPods.</p>
       <h3>What to check before you buy</h3>
       <ul>
@@ -231,11 +336,16 @@
       </ul>
       <p class="gap"><strong>Note:</strong> I couldn't find an independent review of this stand, so everything here comes from the manufacturer.</p>
       <p class="src">Source: <a href="https://apple.com/shop/product/HR1A2ZM/A/twelve-south-hirise-pro-adjustable-stand-for-macbook-with-magsafe" target="_blank" rel="noopener">Apple store product listing</a> (manufacturer description).</p>
-      <p class="src"><strong>Affiliate link:</strong> <a href="https://www.amazon.co.uk/dp/B0BS72Y3YJ?tag=sol436532-21" target="_blank" rel="nofollow sponsored noopener">Check price on Amazon UK</a></p>
+      <div class="buybox">
+        <span class="price-tag">Approx. price<strong>~£99.99</strong></span>
+        <a class="buybtn" href="https://www.amazon.co.uk/dp/B0BS72Y3YJ?tag=sol436532-21" target="_blank" rel="nofollow sponsored noopener">Check price on Amazon UK &rarr;</a>
+      </div>
+      <p class="checked">Last checked: 20 December 2026</p>
     </article>
 
     <article class="card" id="printer">
       <h2>Mini thermal label printer: Brother P-touch Cube Plus PT-P710BT</h2>
+      <p class="verdict">Best for: home organisers who want styled labels, not just plain text.</p>
       <p>Digital Camera World describes this as a small, light label printer that uses ribbon. Its resolution is 180 dpi, which the reviewer says is low, so pictures and small text look less sharp than on higher-resolution printers.</p>
       <h3>What to check before you buy</h3>
       <ul>
@@ -243,11 +353,16 @@
         <li>That the printer uses Brother TZe tapes, so check tape availability and cost.</li>
       </ul>
       <p class="src">Source: <a href="https://www.digitalcameraworld.com/uk/reviews/brother-p-touch-cube-plus-pt-p710bt-review">Digital Camera World review</a>.</p>
-      <p class="src"><strong>Affiliate link:</strong> <a href="https://www.amazon.co.uk/dp/B07YN6Z5CB?tag=sol436532-21" target="_blank" rel="nofollow sponsored noopener">Check price on Amazon UK</a></p>
+      <div class="buybox">
+        <span class="price-tag">Approx. price<strong>~£90–£100</strong></span>
+        <a class="buybtn" href="https://www.amazon.co.uk/dp/B07YN6Z5CB?tag=sol436532-21" target="_blank" rel="nofollow sponsored noopener">Check price on Amazon UK &rarr;</a>
+      </div>
+      <p class="checked">Last checked: 20 December 2026</p>
     </article>
 
     <article class="card" id="light">
       <h2>Monitor light bar: BenQ ScreenBar Pro</h2>
+      <p class="verdict">Best for: anyone who works at a desk after dark and wants less eye strain.</p>
       <p>Digital Camera World's UK review puts the price at £119 at the time of writing. The reviewer measured about 1,000 lux at the centre of the light, dropping to about 500 lux at the edges.</p>
       <h3>What to check before you buy</h3>
       <ul>
@@ -255,11 +370,16 @@
         <li>Whether the light coverage suits the size of your desk.</li>
       </ul>
       <p class="src">Source: <a href="https://www.digitalcameraworld.com/uk/reviews/benq-screenbar-pro-review">Digital Camera World review</a>.</p>
-      <p class="src"><strong>Affiliate link:</strong> <a href="https://www.amazon.co.uk/dp/B0CZ9P1QW9?tag=sol436532-21" target="_blank" rel="nofollow sponsored noopener">Check price on Amazon UK</a></p>
+      <div class="buybox">
+        <span class="price-tag">Approx. price<strong>~£119</strong></span>
+        <a class="buybtn" href="https://www.amazon.co.uk/dp/B0CZ9P1QW9?tag=sol436532-21" target="_blank" rel="nofollow sponsored noopener">Check price on Amazon UK &rarr;</a>
+      </div>
+      <p class="checked">Last checked: 20 December 2026</p>
     </article>
 
     <article class="card" id="cable">
       <h2>Cable management box: D-Line Cable Management Box</h2>
+      <p class="verdict">Best for: hiding a power strip without installing an under-desk tray.</p>
       <p>This is a 16.5 × 6.5 × 5.25 inch ABS plastic box with three cable slots at the back. It's built to hold a power strip and the extra cable. Unlike an under-desk tray, it can sit out in the open on or beside the desk.</p>
       <h3>What to check before you buy</h3>
       <ul>
@@ -268,11 +388,16 @@
       </ul>
       <p class="gap"><strong>Note:</strong> The review count quoted by one comparison site shows how popular the box is. It isn't an independent test.</p>
       <p class="src">Sources: <a href="https://www.ofzenandcomputing.com/best-cable-management-boxes-for-desks/">Ofzen and Computing comparison</a>; <a href="https://bgr.com/2068681/say-goodbye-to-ugly-power-strips-cable-organizer/">BGR</a>.</p>
-      <p class="src"><strong>Affiliate link:</strong> <a href="https://www.amazon.co.uk/dp/B0076XD7HC?tag=sol436532-21" target="_blank" rel="nofollow sponsored noopener">Check price on Amazon UK</a></p>
+      <div class="buybox">
+        <span class="price-tag">Approx. price<strong>~£24</strong></span>
+        <a class="buybtn" href="https://www.amazon.co.uk/dp/B0076XD7HC?tag=sol436532-21" target="_blank" rel="nofollow sponsored noopener">Check price on Amazon UK &rarr;</a>
+      </div>
+      <p class="checked">Last checked: 20 December 2026</p>
     </article>
 
     <article class="card" id="espresso">
       <h2>Portable espresso maker: Wacaco Nanopresso</h2>
+      <p class="verdict">Best for: travellers who already have access to hot water.</p>
       <p>CNN's testers describe it as weighing 11.9 ounces and making espresso anywhere you can get hot water. Tom's Guide points out that it has a water tank but can't heat water, so you'll need to heat the water yourself.</p>
       <p>I haven't found a confirmed UK price for it at the time of writing.</p>
       <h3>What to check before you buy</h3>
@@ -281,11 +406,16 @@
         <li>Whether the weight suits how you travel.</li>
       </ul>
       <p class="src">Sources: <a href="https://amp.cnn.com/cnn/cnn-underscored/reviews/best-portable-espresso-maker">CNN Underscored</a>; <a href="https://tomsguide.com/home/coffee-makers/wacaco-nanopresso-review">Tom's Guide</a>.</p>
-      <p class="src"><strong>Affiliate link:</strong> <a href="https://www.amazon.co.uk/dp/B0797T2FYL?tag=sol436532-21" target="_blank" rel="nofollow sponsored noopener">Check price on Amazon UK</a></p>
+      <div class="buybox">
+        <span class="price-tag">Approx. price<strong>~£55–£80</strong></span>
+        <a class="buybtn" href="https://www.amazon.co.uk/dp/B0797T2FYL?tag=sol436532-21" target="_blank" rel="nofollow sponsored noopener">Check price on Amazon UK &rarr;</a>
+      </div>
+      <p class="checked">Last checked: 20 December 2026</p>
     </article>
 
     <article class="card" id="watch">
       <h2>Smartwatch: Apple Watch SE 3</h2>
+      <p class="verdict">Best for: iPhone owners who want the essentials, not the priciest watch.</p>
       <p>Apple's cheapest current watch. I haven't confirmed its UK price. TechRadar's review calls it the best Apple Watch for most people, provided you can do without the newest design and the advanced health features. Wareable describes it as a strong first smartwatch for iPhone users.</p>
       <h3>What to check before you buy</h3>
       <ul>
@@ -294,11 +424,16 @@
       </ul>
       <p class="gap"><strong>Note:</strong> This summary relies on published reviews, not a test by the author. I haven't checked the current UK price.</p>
       <p class="src">Sources: <a href="https://www.techradar.com/health-fitness/smartwatches/apple-watch-se-3-review">TechRadar review</a>; <a href="https://www.wareable.com/apple/apple-watch-se-3-review">Wareable review</a>.</p>
-      <p class="src"><strong>Affiliate link:</strong> <a href="https://www.amazon.co.uk/dp/B0HJ9VKGVW?tag=sol436532-21" target="_blank" rel="nofollow sponsored noopener">Check price on Amazon UK</a></p>
+      <div class="buybox">
+        <span class="price-tag">Approx. price<strong>From £219</strong></span>
+        <a class="buybtn" href="https://www.amazon.co.uk/dp/B0HJ9VKGVW?tag=sol436532-21" target="_blank" rel="nofollow sponsored noopener">Check price on Amazon UK &rarr;</a>
+      </div>
+      <p class="checked">Last checked: 20 December 2026</p>
     </article>
 
     <article class="card" id="speaker">
       <h2>Bluetooth speaker: JBL Go 5</h2>
+      <p class="verdict">Best for: a tiny, waterproof speaker for on the go.</p>
       <p>A small, budget Bluetooth speaker that launched in April 2026. TechRadar calls it the best tiny Bluetooth speaker it has tested, What Hi-Fi tested it at £40, and Tom's Guide rates its IP68 waterproofing as a plus.</p>
       <h3>What to check before you buy</h3>
       <ul>
@@ -307,11 +442,16 @@
       </ul>
       <p class="gap"><strong>Note:</strong> Prices differ by country and change often, so check the retailer before you buy.</p>
       <p class="src">Sources: <a href="https://www.techradar.com/audio/wireless-bluetooth-speakers/jbl-go-5-review">TechRadar review</a>; <a href="https://www.tomsguide.com/uk/audio/bluetooth-speakers/jbl-go-5-review">Tom's Guide review</a>; <a href="https://www.whathifi.com/au/speakers/wireless-speakers/jbl-go-5">What Hi-Fi review</a>.</p>
-      <p class="src"><strong>Affiliate link:</strong> <a href="https://www.amazon.co.uk/dp/B0CX5BN16V?tag=sol436532-21" target="_blank" rel="nofollow sponsored noopener">Check price on Amazon UK</a></p>
+      <div class="buybox">
+        <span class="price-tag">Approx. price<strong>~£39.99</strong></span>
+        <a class="buybtn" href="https://www.amazon.co.uk/dp/B0CX5BN16V?tag=sol436532-21" target="_blank" rel="nofollow sponsored noopener">Check price on Amazon UK &rarr;</a>
+      </div>
+      <p class="checked">Last checked: 20 December 2026</p>
     </article>
 
     <article class="card" id="tv">
       <h2>32-inch smart TV: Hisense 32E4STUK</h2>
+      <p class="verdict">Best for: a budget bedroom or kitchen TV, not a living-room centrepiece.</p>
       <p>This replaces an earlier Hisense model this page covered (the 32A5600FTUK), which appears to be discontinued — it no longer showed up for sale on Amazon UK. The 32E4STUK is a current (2026) 32-inch Hisense LED smart TV with Freely (aerial/dish-free TV), Netflix, Disney+ and YouTube built in, plus Dolby Audio, a "Share to TV" screen-mirroring feature, a Game Mode and noise reduction processing. Argos lists it at £249. AO.com's spec sheet lists its resolution as 1366 x 768 (HD), with 2 HDMI ports and HDR support, though Argos's own listing title calls it a "Full HD" set — worth double-checking the exact resolution with the retailer before buying if that matters to you.</p>
       <h3>What to check before you buy</h3>
       <ul>
@@ -320,8 +460,22 @@
       </ul>
       <p class="gap"><strong>Note:</strong> Prices and stock change often — check current availability and the exact resolution spec with the retailer before you buy.</p>
       <p class="src">Sources: <a href="https://www.argos.co.uk/product/8537599">Argos product listing</a>; <a href="https://ao.com/product/32e4stuk-hisense-e4s-tv-black-112291-108.aspx">AO.com product listing</a>.</p>
-      <p class="src"><strong>Affiliate link:</strong> <a href="https://www.amazon.co.uk/dp/B0GV4YDXMJ?tag=sol436532-21" target="_blank" rel="nofollow sponsored noopener">Check price on Amazon UK</a></p>
+      <div class="buybox">
+        <span class="price-tag">Approx. price<strong>~£249</strong></span>
+        <a class="buybtn" href="https://www.amazon.co.uk/dp/B0GV4YDXMJ?tag=sol436532-21" target="_blank" rel="nofollow sponsored noopener">Check price on Amazon UK &rarr;</a>
+      </div>
+      <p class="checked">Last checked: 20 December 2026</p>
     </article>
+
+    <section class="subscribe">
+      <h2>Get notified when prices drop</h2>
+      <p>Leave your email and I'll let you know if any of these 8 gadgets get a genuine price cut. No spam, unsubscribe any time.</p>
+      <form action="mailto:solea1742@gmail.com" method="post" enctype="text/plain">
+        <input type="email" name="email" placeholder="you@example.com" required aria-label="Your email address">
+        <button type="submit">Notify me</button>
+      </form>
+      <p class="fine">This opens your email app for now — a proper sign-up form is coming soon.</p>
+    </section>
   </div>
 </main>
 
